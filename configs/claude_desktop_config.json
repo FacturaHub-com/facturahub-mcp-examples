@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "facturahub": {
+      "command": "npx",
+      "args": ["-y", "facturahub-mcp"],
+      "env": {
+        "FACTURAHUB_API_KEY": "tu-api-key"
+      }
+    }
+  }
+}
